@@ -1,0 +1,19 @@
+¡Último gran paso! Necesitamos que la aplicación funcione al 100% SIN CONEXIÓN A INTERNET (Offline / Senza Connessione), especialmente la vista del alumno y el acceso a su rutina activa.
+
+Por favor, programa la siguiente lógica de persistencia offline:
+
+1. SERVICE WORKER Y CACHÉ (Vite PWA):
+   - Configura el plugin de PWA (o añade un Service Worker 'sw.js' básico) con una estrategia de "Cache First" para los recursos estáticos.
+   - Debe cachear en el celular todo lo necesario para que la app cargue de inmediato en modo avión: HTML, archivos JS/CSS compilados, las fuentes tipográficas, los logos y los iconos básicos.
+
+2. PERSISTENCIA DE LA RUTINA EN LOCALSTORAGE:
+   - Cada vez que el alumno abre la app con internet, guarda automáticamente su rutina completa, su perfil (peso, altura, etc.) y su historial de bienestar en el 'localStorage' del navegador.
+   - Modifica la lógica de carga para que, si el dispositivo no tiene conexión ('navigator.onLine === false' o si falla la petición al servidor), la app cargue DIRECTAMENTE los datos guardados en el 'localStorage'.
+   - El alumno debe poder abrir la app offline, ver su rutina del día, iniciar los ejercicios y usar el temporizador (Timer) sin que se quede la pantalla en blanco ni cargando infinitamente.
+
+3. COLA DE SINCRONIZACIÓN (Sincronizzazione in coda):
+   - Si el alumno completa el entrenamiento o registra su bienestar del día estando sin conexión, guarda estos datos en una cola de pendientes ('pendingSync') en localStorage.
+   - Programa un detector de red para que, en cuanto el celular detecte que volvió el internet, sincronice de forma automática e invisible esos datos con la base de datos para que a Francesca le aparezcan actualizados.
+
+4. INDICADOR VISUAL "OFFLINE":
+   - Si la app detecta que no hay internet, muestra un pequeño indicador sutil y muy elegante abajo o arriba en la pantalla (ej. un micro-badge que diga "Modo Offline" o "Offline" en tono turquesa apagado o gris) para que el alumno sepa que está usando la versión guardada localmente.

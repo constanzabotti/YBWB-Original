@@ -1,0 +1,30 @@
+¡Hola! Necesitamos implementar estas correcciones urgentes y perfeccionar el Onboarding (guía inicial) para que sea extremadamente simple de entender.
+
+1. GUÍA INICIAL ULTRA SIMPLE (Estilo "para un niño de 5 años"):
+   - Asegúrate de que esta guía SOLO aparezca la primera vez que un usuario entra a la app (contrólalo estrictamente con localStorage para que no se repita cada vez que se loguean).
+   - Divide la guía en dos opciones muy visuales con botones grandes: "Sono Francesca (Trainer)" o "Sono un Allievo (Studente)".
+   - Usa textos cortísimos, íconos grandes y explicaciones súper masticadas:
+     * Si eligen TRAINER:
+       - 1. ➕ "Toca el botón '+' para agregar a tus alumnos."
+       - 2. 🏋️ "Arma su rutina con los ejercicios interactivos."
+       - 3. 👀 "Mira el semáforo de bienestar para ver si están cansados o felices."
+     * Si eligen ESTUDIANTE:
+       - 1. 📝 "Completa tus datos (peso, altura) para activar tu perfil."
+       - 2. ⚡ "Dale al 'Play' en tu rutina, entrena y gana puntos (XP) para subir de nivel."
+       - 3. 💬 "Escríbele a Francesca por el chat si te duele algo."
+   - Incluye un botón enorme y brillante abajo: "¡VAMOS! / INIZIA!" que cierre la guía para siempre.
+
+2. ARREGLAR EL CHECK-IN DIARIO (Error 400 - 'studentId Required'):
+   - Al presionar el botón para enviar el bienestar diario, sale un error rojo que dice que falta el 'studentId'. 
+   - Asegúrate de que el ID del alumno que inició sesión (o entró por link ?user=) se adjunte de forma obligatoria en la función que envía los datos del check-in.
+
+3. REPARAR EL BUCLE INFINITO (Dimensione massima dello stack superata):
+   - En el teléfono de Virginia saltó un cartel rosa de "Maximum call stack size exceeded". Esto es un bucle infinito en los renderizados.
+   - Revisa los 'useEffect' principales en 'App.tsx' o en las pantallas de inicio. Asegúrate de que las dependencias estén bien puestas y que no se queden atrapados en un bucle validando datos o redireccionando sin parar.
+
+4. REDISEÑO COMPLETO DEL CHAT (Estilo WhatsApp):
+   - El chat actual es incómodo y muestra correos electrónicos largos en el medio. Rediséñalo por completo para que parezca WhatsApp:
+     * Una barra superior con el nombre del contacto y un punto turquesa de "Online".
+     * Quita los textos feos de los correos del medio.
+     * Burbujas redondeadas: tus mensajes a la derecha (fondo turquesa/verde oscuro), los mensajes recibidos a la izquierda (fondo gris oscuro), con la hora abajo en chiquito.
+     * Barra inferior limpia con el espacio para escribir y un ícono de avioncito turquesa para enviar.

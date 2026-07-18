@@ -1,0 +1,23 @@
+Necesitamos resolver y pulir los siguientes puntos clave en la aplicación para que quede 100% funcional y profesional:
+
+1. BASE DE DATOS DE CROSSFIT DESDE CERO:
+   - La categoría "Cross-Training / CrossFit" está vacía. Por favor, genera un array inicial robusto en 'exercisesData.ts' con al menos 20 ejercicios clásicos de CrossFit (ej: Thrusters, Clean & Jerk, Snatch, Box Jumps, Wall Balls, Burpees, Double Unders).
+   - Clasifícalos correctamente por su función (Calentamiento, Bloque Principal/WOD, Estiramiento).
+
+2. SOLUCIÓN A LOS VIDEOS/ANIMACIONES DE EJERCICIOS:
+   - Actualmente ningún ejercicio muestra video. Asegúrate de que el componente del reproductor de video ('ExerciseVideo' o similar) tenga un fallback automático: si no encuentra un archivo local, debe usar una animación CSS estructurada, un SVG interactivo en movimiento, o una URL pública de un GIF que represente el movimiento (puedes usar enlaces de GIFs genéricos de fitness de código abierto). ¡La pantalla no puede quedar vacía ni rota!
+
+3. FLUJO COMPLETO DE ALUMNOS Y LINKS COMPARTIBLES:
+   - En la vista del Trainer, añade la opción real de "Crear Nuevo Alumno" mediante un formulario (Nombre, Categoría, Notas).
+   - Cada vez que se cree un alumno, debe generarse su propia base de datos (progreso, XP de inicio a 0, reporte de bienestar vacío).
+   - Añade un botón de "Compartir Link" al lado de cada alumno. Al presionarlo, debe copiar al portapapeles un enlace dinámico único usando parámetros de URL (ej: '?user=NombreDelAlumno').
+   - Configura la app para que, si se detecta ese parámetro en la URL, se abra directamente en la "Vista de Alumno" (mostrando sus puntos, su nivel y su rutina) bloqueando el acceso al panel del entrenador.
+
+4. PANTALLA DE BIENVENIDA CON GUÍA RÁPIDA (ONBOARDING):
+   - La primera vez que una persona ingresa a la aplicación (puedes controlarlo con un valor en localStorage como 'hasSeenTutorial'), debe aparecer una sobre-pantalla (Modal / Overlay) elegante en fondo negro y detalles turquesas.
+   - Esta pantalla debe tener una guía fácil, interactiva y simple con dos pestañas o un selector:
+     * "Guía para el Trainer": Explicación breve de 3 puntos (Crear alumnos, asignar rutinas en bloques, monitorear alertas de bienestar).
+     * "Guía para el Estudiante": Explicación breve de 3 puntos (Ver tu rutina con timer, ganar puntos/XP para subir de nivel, registrar tu bienestar diario).
+   - Incluye un botón destacado "¡Empezar!" que cierre la guía y guarde el estado para que no vuelva a aparecer molestando después.
+
+Por favor, mantén la consistencia de los estados usando localStorage para que los datos persistan al recargar la página y respeta el diseño premium negro y turquesa.

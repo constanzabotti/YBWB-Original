@@ -1,0 +1,22 @@
+¡Hola! Estamos probando la app en dispositivos reales y han surgido tres problemas críticos que debemos solucionar de inmediato bajo el mismo diseño premium negro y turquesa:
+
+1. CORRECCIÓN DEL REGISTRO DE BIENESTAR (Error 400 - 'studentId Required'):
+   - Al enviar el formulario de "check-in" diario, la petición falla porque no se está enviando el 'studentId'.
+   - Asegúrate de que, al cargar la vista de alumno (ya sea por parámetro '?user=' o recuperado de localStorage), el ID del alumno activo quede guardado en el estado global.
+   - Vincula de forma obligatoria ese ID al payload de la solicitud POST del check-in diario para que el backend lo reciba correctamente y no devuelva un Error 400.
+
+2. CORRECCIÓN DEL BUCLE INFINITO (Dimensione massima dello stack...):
+   - Hay un bucle de renderizado infinito que dispara el error "Maximum call stack size exceeded". 
+   - Revisa minuciosamente los 'useEffect' en 'App.tsx' y en el componente de Check-In/Onboarding. Evita que un cambio de estado active una redirección o validación de conexión que a su vez vuelva a actualizar el estado infinitamente. Añade los arrays de dependencias correctos.
+
+3. REDISEÑO TOTAL DEL CHAT (Estilo WhatsApp Turquesa):
+   - El espacio actual de mensajería es muy pequeño, incómodo y visualmente tosco. Queremos un rediseño completo estilo WhatsApp:
+     * HEADER: Una barra superior delgada con el avatar/foto de perfil de Francesca, su nombre ("Francesca Fonzo") y un indicador discreto de "Online" en turquesa.
+     * CUERPO DE CHAT (Ancho Completo): Un fondo limpio y oscuro. Las burbujas de chat deben ocupar el ancho adecuado:
+       - Los mensajes del alumno se alinean a la derecha, en una burbuja con tono turquesa/verde oscuro y texto claro.
+       - Los mensajes de Francesca se alinean a la izquierda, en una burbuja gris oscuro o negro mate con detalles turquesas.
+       - Cada burbuja debe tener esquinas redondeadas y la hora de envío pequeñita en la esquina inferior.
+     * QUITAR RUIDO VISUAL: Elimina las cajas grandes con correos electrónicos completos (como constanzabotti@gmail.com) del medio del chat; el nombre o el rol deben ser limpios y sutiles.
+     * BARRA DE ENVIAR (Bottom Bar): Un campo de texto redondeado y elegante abajo del todo con un botón clásico de enviar (un icono de flecha/avión de papel en turquesa) a la derecha.
+
+Por favor, aplica estos tres parches ahora mismo manteniendo el código limpio y libre de errores de compilación.

@@ -1,0 +1,19 @@
+¡Atención! Vamos a hacer un cambio de dirección estratégico en la aplicación para volver a su concepto, identidad y fuerza original:
+
+1. RESTAURACIÓN DE LA MARCA ORIGINAL (¡CRÍTICO!):
+   - El nombre de la aplicación vuelve a ser obligatoriamente: "You better work b*tch". Este nombre comercial NUNCA se traduce bajo ninguna circunstancia y debe aparecer destacado en la app.
+   - Elimina por completo toda la información, textos, referencias, logos y planes de entrenamiento específicos de Francesca Fonzo. La app vuelve a ser una plataforma de entrenamiento de marca propia, limpia y comercial.
+   - Mantén la estética premium de fondo negro mate con acentos y detalles en turquesa brillante.
+
+2. SISTEMA MULTI-IDIOMA (Selector de Idioma):
+   - Configura el idioma principal y por defecto de toda la aplicación en INGLÉS.
+   - Añade un botón/selector de idioma muy elegante en la barra superior (Header) o en el menú de configuración (ej: un icono de planeta o banderas) que permita al usuario cambiar instantáneamente entre INGLÉS y ESPAÑOL (o Italiano).
+   - Toda la interfaz (botones, onboarding, campos de bienestar, temporizador) debe adaptarse al idioma seleccionado, asegurando que el nombre "You better work b*tch" permanezca siempre intacto.
+
+3. CONSOLIDACIÓN DE FUNCIONALIDADES (Manteniendo lo que funciona):
+   - ONBOARDING SIMPLE: Mantén la pantalla de guía inicial ultra simple ("para un niño de 5 años") dividida en "Trainer" y "Student" con sus 3 pasos icónicos, ahora adaptada al sistema multi-idioma.
+   - FORMULARIO DE SALUD: Sigue siendo obligatorio la primera vez que ingresa un alumno: Weight (Peso), Height (Altura), Objective (Objetivo) e Injuries (Lesiones), guardándose de forma segura en localStorage.
+   - CHAT ESTILO WHATSAPP: Mantén el hermoso diseño de chat de pantalla completa con burbujas (derecha para usuario, izquierda para entrenador) pero con un perfil genérico de "Coach / Trainer" en lugar de Francesca.
+   - MONETIZACIÓN HÍBRIDA (Paywall): Mantén el bloqueo para cuentas básicas que vengan del influencer. Si 'hasSubscription: false', se bloquean rutinas y gamificación, mostrando la tarjeta de suscripción con el botón de pago redirigible y el botón "I have already paid / Ho già pagato" para activación manual.
+
+Por favor, limpia el código de las referencias anteriores y haz que la app compile de manera impecable con esta nueva estructura global.

@@ -1,0 +1,20 @@
+Urgente: La aplicación actual es solo una maqueta visual y ninguno de los botones ni funciones reales está operativo. Necesito que programes e integres la lógica completa en React para que todo funcione de verdad. Implementa los siguientes módulos con código real y funcional:
+
+1. BASE DE DATOS DE EJERCICIOS Y ANIMACIONES:
+   - Crea un estado o base de datos local (array de objetos) con ejercicios predefinidos clasificados por músculos (ej. Hombro: "Press Militar", "Elevaciones Laterales", "Pájaros").
+   - Cada ejercicio debe incluir una pequeña animación visual funcional (puedes usar un componente CSS animado, un SVG interactivo o un contenedor de video/GIF que simule la ejecución correcta).
+
+2. CREADOR DE RUTINAS INTERACTIVO (Panel del Entrenador):
+   - Al seleccionar un grupo muscular (ej. "Día de Hombro"), la app debe desplegar automáticamente la lista con los ejercicios de ese músculo y sus respectivas animaciones.
+   - AGREGAR MANUALMENTE: Si un ejercicio no está en la lista, programa un formulario flotante (Modal) para "Agregar Ejercicio Manualmente". Debe permitir escribir el nombre del ejercicio, seleccionar el músculo y simular la subida de un video (al guardar, este nuevo ejercicio debe inyectarse inmediatamente en la base de datos local para que quede guardado para siempre).
+
+3. CONTROL DE BIENESTAR (Wellness Tracker):
+   - Activa el módulo para que el alumno pueda registrar diariamente sus métricas reales: Nivel de Fatiga, Calidad de Sueño (1-5 estrellas) y Adherencia al plan.
+   - Si los niveles de fatiga son muy altos, el sistema debe disparar la Alerta Predictiva en el panel del entrenador en color turquesa.
+
+4. BLOG DE EDUCACIÓN:
+   - Programa una sección de feed funcional donde Francesca pueda publicar artículos o tips rápidos de entrenamiento y nutrición para sus alumnos, con la opción de dar "Me gusta" o guardar el post.
+
+5. NAVEGACIÓN Y CORRECCIÓN TOTAL:
+   - Asegúrate de que el botón "Start" inicie el temporizador real del entrenamiento y el flujo de gamificación RPG (+XP al terminar).
+   - Todo debe estar integrado bajo la paleta de colores (Negro, Blanco y Turquesa) y bajo la marca "Francesca Fonzo - App Oficial". No dejes ninguna función con un 'alert' o vacía; escribe la lógica funcional en TypeScript.

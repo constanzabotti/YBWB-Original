@@ -1,0 +1,19 @@
+¡Excelente progreso! Tenemos un conjunto de mejoras críticas de lógica y consistencia de interfaz que debemos implementar de inmediato:
+
+1. TRADUCCIÓN UNIFORME AL ITALIANO:
+   - Toda la interfaz debe ser completamente uniforme en un solo idioma. Como Francesca es italiana, traduce absolutamente todo al ITALIANO (botones, etiquetas, menús, textos de ayuda y secciones). Elimina cualquier mezcla de español o inglés que haya quedado en los componentes.
+
+2. LÓGICA DE PREMIOS (PREMI) CONDICIONAL:
+   - En la sección del alumno, el bloque de "Premios" o "Recompensas" solo debe ser visible si el entrenador (Francesca) ha definido y escrito previamente cuáles son esos premios en su panel de control.
+   - Si Francesca deja ese campo vacío o no ha definido premios para ese alumno en particular, la sección de premios debe ocultarse por completo de la vista del estudiante (para no generar falsas expectativas o dejar bloques vacíos).
+
+3. FORMULARIO OBLIGATORIO DE INICIO (ONBOARDING DE SALUD):
+   - La primera vez que un alumno ingresa a la app (antes de poder ver su rutina o tocar cualquier botón), debe bloquearse la pantalla con un formulario obligatorio de perfil de salud.
+   - El alumno DEBE rellenar obligatoriamente los siguientes campos antes de empezar: Peso (Peso), Altura (Altezza), Objetivo (Obiettivo) y Lesiones/Dolores (Infortuni/Dolori). 
+   - Estos datos deben guardarse inmediatamente en su perfil y estar visibles para Francesca en el panel de control del entrenador.
+
+4. ASIGNACIÓN MASIVA DE RUTINAS (PANEL DEL TRAINER):
+   - En la sección del Entrenador donde están las "Rutinas ya armadas" (los bloques predefinidos de CrossFit, Postural o Ricomposizione), añade un botón destacado que diga "Asignar a Alumnos" o "Assegna a Allievi".
+   - Al hacer clic, debe abrirse una lista con casillas de verificación (checkboxes) de todos los alumnos creados para que Francesca pueda seleccionar a varios alumnos a la vez y sumarlos/vincularlos a esa rutina específica con un solo clic.
+
+Por favor, mantén la consistencia en el localStorage para que los datos queden guardados y respeta la estética premium en negro y turquesa.
